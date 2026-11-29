@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
+    <PackageId>Typesense.Aspire.Client</PackageId>
     <Description>Aspire-style Typesense client integration for any .NET application: resilient, health-checked, telemetry-enabled ITypesenseClient registration.</Description>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591</NoWarn>

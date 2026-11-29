@@ -6,8 +6,8 @@ Aspire-style [Typesense](https://typesense.org) client integrations for **any .N
 
 | Package | Purpose |
 |---|---|
-| `CommunityToolkit.Aspire.Typesense.Client` | Registers a resilient, health-checked, telemetry-enabled `ITypesenseClient` in DI |
-| `CommunityToolkit.Aspire.Typesense.Simulation` | Full in-memory Typesense engine behind the same `ITypesenseClient` interface |
+| `Typesense.Aspire.Client` | Registers a resilient, health-checked, telemetry-enabled `ITypesenseClient` in DI |
+| `Typesense.Aspire.Simulation` | Full in-memory Typesense engine behind the same `ITypesenseClient` interface |
 
 ## Quick start
 
