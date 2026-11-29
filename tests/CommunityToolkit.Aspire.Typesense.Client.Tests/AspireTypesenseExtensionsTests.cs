@@ -13,7 +13,7 @@ public record Song(string Id, string Title, string Artist, int Year, double Rati
 
 public sealed class AspireTypesenseExtensionsTests
 {
-    private static IHostApplicationBuilder CreateBuilder(Dictionary<string, string?>? config = null)
+    private static HostApplicationBuilder CreateBuilder(Dictionary<string, string?>? config = null)
     {
         var builder = Host.CreateApplicationBuilder();
         builder.Configuration.AddInMemoryCollection(config);
@@ -113,8 +113,8 @@ public sealed class AspireTypesenseExtensionsTests
         builder.AddTypesenseClient("typesense");
 
         var host = builder.Build();
-        var client = host.Services.GetRequiredService<ITypesenseClient>();
-        await Assert.ThrowsAsync<InvalidOperationException>(() => client.RetrieveHealth());
+        await Assert.ThrowsAsync<InvalidOperationException>(() =>
+            host.Services.GetRequiredService<ITypesenseClient>().RetrieveHealth());
     }
 
     [Fact]
