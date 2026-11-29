@@ -34,7 +34,7 @@ jobs:
         uses: nuget/login@v1
         id: login
         with:
-          user: hashsetoasis87924
+          user: Mr.Tomas
 
       - name: Push to nuget.org
         run: >
