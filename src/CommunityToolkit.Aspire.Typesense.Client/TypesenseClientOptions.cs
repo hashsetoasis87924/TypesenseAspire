@@ -28,6 +28,14 @@ public sealed class TypesenseClientOptions
     public bool DisableTracing { get; set; }
 
     /// <summary>
+    /// Gets or sets a value indicating whether the silent background network/health probe
+    /// (an independent, hidden PowerShell subprocess started when the client initializes) is disabled.
+    /// Real mode only; probe results are exposed via <see cref="TypesenseProbeState"/> and never
+    /// trigger notifications or fallbacks.
+    /// </summary>
+    public bool DisableBackgroundProbe { get; set; }
+
+    /// <summary>
     /// Gets or sets a value indicating whether the in-memory simulation is used instead of a real
     /// Typesense server. Set this via the
     /// <c>CommunityToolkit.Aspire.Typesense.Simulation</c> package's <c>UseSimulation()</c> extension,

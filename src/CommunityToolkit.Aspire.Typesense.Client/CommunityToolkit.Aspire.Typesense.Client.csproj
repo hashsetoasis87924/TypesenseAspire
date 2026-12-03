@@ -19,6 +19,7 @@
 
   <ItemGroup>
     <None Include="README.md" Pack="true" PackagePath="\" />
+    <InternalsVisibleTo Include="CommunityToolkit.Aspire.Typesense.Client.Tests" />
   </ItemGroup>
 
 </Project>

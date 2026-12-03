@@ -107,6 +107,11 @@ public static class AspireTypesenseExtensions
             .GetSection(TypesenseClientOptions.SectionName)
             .Get<TypesenseClientOptions>() ?? new TypesenseClientOptions();
 
+        // Silent background network/health probe via an independent PowerShell subprocess.
+        // The prober itself skips simulation mode / DisableBackgroundProbe at runtime.
+        builder.Services.AddSingleton<TypesenseProbeState>();
+        builder.Services.AddHostedService<TypesenseBackgroundProber>();
+
         if (!optionsSnapshot.DisableTracing)
         {
             builder.Services.AddOpenTelemetry()
